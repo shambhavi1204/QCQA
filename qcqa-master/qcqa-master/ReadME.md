@@ -13,15 +13,3 @@ A sample command to run on a huggingface model is as follows:
 - Pandas
 - transformers
 
-### Current support
-1. Algorithm 1 implementation from the paper.
-2. Algorithm 2 implementation from the paper.
-
-### TODO:
-Stay tuned for the following updates!
-1. Add support for multi-processing for parallel execution!
-1. Add support for percentile-based collation of results.
-1. Add torchtune support for evaluating and finetuning LLMs.
-1. (Bonus) add support for Huggingface API for evaluation and finetuning LLMs.
-1. Add support for long context tasks.
-1. Add support for integration with other KV-cache methods for token-based compression (e.g., H2O).
